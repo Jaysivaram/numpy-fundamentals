@@ -29,3 +29,29 @@ arr3.resize((2, 2))  # 5 items -> 4 items, drops the last one
 print("Resize bigger (adds 0s):\n", arr2)
 
 print("Resize smaller (drops items):\n", arr3)
+
+print("####################################")
+a = np.array([
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+])
+
+print(a.flatten())
+print(b.flatten)
+
+# pbm 3
+# b = a.flatten()
+
+# b[1] = 100
+
+
+#pbm 4
+b = a.ravel()
+b[1] = 100
+print(a,b)
+
+# print(a.ravel())
+
+
+# five answer is ravel
